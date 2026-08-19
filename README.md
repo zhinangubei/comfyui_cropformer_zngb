@@ -83,18 +83,13 @@ CropFormer 依赖 **detectron2** 与 mask2former 项目里的 **MSDeformAttn 自
 CUDA 算子**，需要 C++/CUDA 编译环境（Windows 需安装 *Visual Studio Build
 Tools* 的 Desktop C++ 组件，以及与 PyTorch 匹配的 CUDA Toolkit）。
 
-用 **ComfyUI 所用的同一个 Python 解释器**运行安装脚本：
-
-```powershell
-& 'D:\conda-envs\comfyui-CU124-PY311\python.exe' install.py
-```
+运行安装脚本：install.py
 
 脚本会：
 1. `git clone` CropFormer 源码到 `third_party/Entity`；
 2. 从源码安装 `detectron2`；
 3. 编译 MSDeformAttn CUDA 算子。
 
-每一步都可单独失败并给出提示，可反复运行。
 
 ### 下载权重
 
