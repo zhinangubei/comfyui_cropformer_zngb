@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+# Downloaded and built by install.py.
+third_party/
+
+# Local model weights and build artifacts.
+*.pth
+*.pt
+*.bin
+build/
+dist/
+*.egg-info/

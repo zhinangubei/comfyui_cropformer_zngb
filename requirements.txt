@@ -1,0 +1,8 @@
+# CropFormer entity-segmentation deps.
+# NOTE: detectron2 + the MSDeformAttn CUDA op are NOT listed here because they
+# must be built from source with a matching C++/CUDA toolchain. Use install.py.
+opencv-python
+numpy
+timm
+scipy
+Pillow
